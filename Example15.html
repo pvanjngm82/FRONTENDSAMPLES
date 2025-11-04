@@ -1,0 +1,74 @@
+<HTML>
+<head>
+<script language="JavaScript">
+
+	var x,y,res,op;
+	
+	function Display(v)
+	{
+		document.Frm_Calculator.Txt_Out.value +=v;
+	}
+
+	function Operate(v)
+	{
+		op = v;
+		x = document.Frm_Calculator.Txt_Out.value;
+		document.Frm_Calculator.Txt_Out.value=0;
+	}
+	
+	function Evaluate()
+	{
+		y = document.Frm_Calculator.Txt_Out.value;
+		
+		if(op == '+')
+			document.Frm_Calculator.Txt_Out.value= eval(x) + eval(y);
+		else if(op == '-')
+			document.Frm_Calculator.Txt_Out.value= eval(x) - eval(y);
+		else if(op == '*')
+			document.Frm_Calculator.Txt_Out.value= eval(x) * eval(y);
+		else if(op == '/')
+			document.Frm_Calculator.Txt_Out.value= eval(x) / eval(y);
+	}
+	
+	function Dot()
+	{
+	}
+	
+</script>
+</head>
+<BODY>
+
+<center> 
+	<form name=Frm_Calculator>
+		<input type=text maxlength=40 size=10 name="Txt_Out"> 
+		<br>
+	
+		<input type=button value=" + " name="Cmd_Plus" onclick="Operate('+')">
+		<input type=button value=" - " name="Cmd_Minus" onclick="Operate('-')">
+		<input type=button value= " * " name="Cmd_Mul" onclick="Operate('*')">
+		<input type=button value=" / " name="Cmd_Div" onclick="Operate('/')">
+	
+		<br>
+		<input type=button value="0" name="Cmd0" onclick="Display(0)">
+		<input type=button value="1" name="Cmd1" onclick="Display(100)">
+		<input type=button value="2" name="Cmd2" onclick="Display(2)">
+		<input type=button value="3" name="Cmd3" onclick="Display(3)">
+		<input type=button value="4" name="Cmd4" onclick="Display(4)">
+	
+		<br>
+		<input type=button value="5" name="Cmd5" onclick="Display(5)">
+		<input type=button value="6" name="Cmd6" onclick="Display(6)">
+		<input type=button value="7" name="Cmd7" onclick="Display(7)">
+		<input type=button value="8" name="Cmd8" onclick="Display(8)">
+		<input type=button value="9" name="Cmd9" onclick="Display(9)">
+
+		<br>
+		<input type=button value="  =  " name=Cmd_Equal onclick="Evaluate()">
+		<input type=reset value="clear" name="Cmd_Clear">
+		<input type=button value="  .  " name="Cmd_Dot" onclick="Dot()">
+	</form>
+</center>
+
+
+</BODY>
+</HTML>

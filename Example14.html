@@ -1,0 +1,40 @@
+<html>
+<head>
+<script language="JavaScript">
+
+	function fg()
+	{
+		document.fgColor=Math.random(1)*100000;
+	}
+
+	function bg()
+	{
+		document.bgColor=Math.random(1)*100000;
+	}
+
+</script>
+
+</head>
+
+<body>
+<h1> Sample example on event handling. </h1>
+
+<form>
+	Enter red : <input type=text name="txt_red">
+	<br> <br>
+
+	Enter green : <input type=text name="txt_green">
+	<br> <br>
+
+	Enter blue : <input type=text name="txt_blue" onblur=(txt1.value=(txt_red.value+txt_green.value+txt_blue.value))>
+	<br> <br>
+
+	Enter blue : <input type=text name="txt1">
+	<br> <br>
+
+	<input type=button value="back ground"  onclick=bg()>
+	<input type=button value="fore ground"  onclick=fg()>
+
+</form>
+</body>
+</html>

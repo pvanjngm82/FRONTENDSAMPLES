@@ -1,0 +1,28 @@
+<html>
+<body>
+<script language="JavaScript">
+	var matrix = new Array();
+	var i;
+
+	for(i = 0; i < 6; i++)
+	{
+		matrix[i] = parseInt(window.prompt("Enter "+i+"th element :"));
+	}
+
+	function Display()
+	{
+		for(i = 0; i < 6; i++)
+		{
+			document.write("matrix[",i,"] = ",matrix[i],"<br> <br>");
+		}
+
+		document.write("<br> <br> <font color=blue size=7> matrix = ",matrix,"</font>");
+	}
+</script>
+
+<form name="Frm1">
+<input type=button onclick=Display() value="Click Here">
+</form>
+
+</body>
+</html>

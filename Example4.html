@@ -1,0 +1,44 @@
+<html>
+<body>
+
+<script language="JavaScript">
+
+	function Add(form)
+	{
+		frm1.txt3.value = eval(form.txt1.value) + eval(form.txt2.value);
+	}
+
+	function Sub(form)
+	{
+		frm1.txt3.value = eval(form.txt1.value) - eval(form.txt2.value);
+	}
+
+	function Mul(form)
+	{
+		frm1.txt3.value = eval(form.txt1.value) * eval(form.txt2.value);
+	}
+
+	function Div(form)
+	{
+		frm1.txt3.value = eval(form.txt1.value) / eval(form.txt2.value);
+	}
+
+</script>
+
+<body>
+	<form name=frm1>
+		<font style="font-size:16pt; color:blue">
+			Enter first value : <input type=text name=txt1 style="font-size:16pt; color:blue">
+			<br> <br>
+			Enter second value : <input type=text name=txt2 style="font-size:16pt; color:blue">
+			<br> <br>
+			Result : <input type=text name=txt3 style="font-size:16pt; color:blue">
+			<br> <br>
+			<input type=button value=Addition onclick=Add(this.form) style="font-size:14pt; color:red">
+			<input type=button value=Substraction onclick=Sub(this.form) style="font-size:14pt; color:red">
+			<input type=button value=Multiplication onclick=Mul(this.form) style="font-size:14pt; color:red">
+			<input type=button value=Division onclick=Div(this.form) style="font-size:14pt; color:red">
+		</font>
+	</form>
+</body>
+</html>

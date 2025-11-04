@@ -1,0 +1,19 @@
+<html>
+<head>
+<script language="JavaScript">
+	var t;
+
+	function Change()
+	{
+		document.bgColor=Math.random(100)*10000000;
+		t = setTimeout("Change()",200);
+	}
+
+</script>
+
+</head>
+
+<body>
+<input type=button name="Cmd1" value=Start onclick=Change()>
+</body>
+</html>
